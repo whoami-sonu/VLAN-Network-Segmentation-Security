@@ -36,12 +36,13 @@ Each PC belongs to a different VLAN to isolate communication.
 
 # ⚡ Key Features
 
-🔥 VLAN Segmentation  
-🔥 Inter-VLAN Routing  
-🔥 Network Isolation  
-🔥 Reduced Broadcast Traffic  
-🔥 Enterprise Network Simulation  
+🔴 VLAN Segmentation  
+🔵 Inter-VLAN Routing  
+🟢 Network Isolation  
+🟠 Reduced Broadcast Traffic  
+🟡 Enterprise Network Architecture  
 
+🔷 Security Through Segmentation 
 ---
 
 # 🛠 Tools & Technologies
